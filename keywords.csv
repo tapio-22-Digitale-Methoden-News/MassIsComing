@@ -16,7 +16,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Felslawine',de,Hazard,#5282c5,#c4b03b,1,0.001011202923797
 'Gletscherabbruch',de,Hazard,#5282c5,#e64128,1,0.0002636881804001
 'Steinschlag Zaun',de,Adaptation,#4257f5,#802d16,1,0.0001063823020624
-'Frostsprengung',de,Causes,#9e3215,#9e3215,1,1.953944039772312e-05
+'Frostsprengung',de,Causes,#9e3215,#9e3215,1,1.660852433806465e-05
 'Tauwetter Rutschung',de,Causes,#9e3215,#315fa8,1,1.3065952513771724e-05
 'Stahlnetz Schutz',de,Adaptation,#4257f5,#802d18,1,1.1986475304108809e-05
 'Stahlnetz Schutz',de,Adaptation,#4257f5,#315fa8,1,1.1986475304108809e-05
