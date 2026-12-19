@@ -17,6 +17,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Gletscherabbruch',de,Hazard,#5282c5,#e64128,1,0.0002636881804001
 'Steinschlag Zaun',de,Adaptation,#4257f5,#802d16,1,0.0001063823020624
 'Frostsprengung',de,Causes,#9e3215,#9e3215,1,1.660852433806465e-05
-'Tauwetter Rutschung',de,Causes,#9e3215,#315fa8,1,1.1106059636705966e-05
 'Stahlnetz Schutz',de,Adaptation,#4257f5,#802d18,1,1.0188504008492488e-05
 'Stahlnetz Schutz',de,Adaptation,#4257f5,#315fa8,1,1.0188504008492488e-05
+'Tauwetter Rutschung',de,Causes,#9e3215,#315fa8,1,9.44015069120007e-06
