@@ -1,6 +1,6 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Gerölllawine',de,Hazard,#5282c5,#e64123,1,986.251478525472
-'Schutzmauer Lawine',de,Adaptation,#4257f5,#e64123,1,2.834039937493441
+'Schutzmauer Lawine',de,Adaptation,#4257f5,#e64123,1,2.408933946869425
 'Felssturz',de,Hazard,#5282c5,#77731f,1,0.0737462549341993
 'Erdrutsch',de,Hazard,#4287f5,#5282c5,1,0.0716124576705486
 'Steinschlag',de,Hazard,#5282c5,#d64118,1,0.0238675930532704
@@ -13,7 +13,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Erdrutsch Zerstörung',de,Impacts,#802d16,#4248f4,1,0.006248477768048
 'Starkregen Hang',de,Causes,#9e3215,#802d16,1,0.0061800105445328
 'Steinschlag Zerstörung',de,Impacts,#802d16,#4257f4,1,0.0011757252369116
-'Felslawine',de,Hazard,#5282c5,#c4b03b,1,0.00044867610930408505
+'Felslawine',de,Hazard,#5282c5,#c4b03b,1,0.000448676109304
 'Gletscherabbruch',de,Hazard,#5282c5,#e64128,1,0.0002636881804001
 'Steinschlag Zaun',de,Adaptation,#4257f5,#802d16,1,9.042495675304e-05
 'Frostsprengung',de,Causes,#9e3215,#9e3215,1,1.660852433806465e-05
